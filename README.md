@@ -19,7 +19,6 @@ I love working on full-stack projects, solving real-world problems, and continuo
 * JavaScript (ES6+)
 * React.js
 * Tailwind CSS
-* Bootstrap
 
 ### Backend
 
@@ -36,7 +35,6 @@ I love working on full-stack projects, solving real-world problems, and continuo
 * Git & GitHub
 * VS Code
 * Postman
-* Firebase
 * Render & Vercel
 
 ---
